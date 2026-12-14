@@ -1,35 +1,41 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { DataObject } from "./config";
-
-export async function saveDataToFile(data: DataObject[], filename: string) {
-	try {
-		const filePath = path.join("./src/assets/", filename);
-		const jsonData = JSON.stringify(data, null, 2);
-		fs.writeFileSync(filePath, jsonData);
-		console.log(`Saved data to ${filename}`);
-	} catch (e) {
-		console.error(`Failed to save ${filename}: ${e}`);
-	}
-}
+import { config, type DataObject } from "./config";
 
 export async function processAndSaveData(
 	skills: DataObject[],
 	ascendancies: DataObject[],
+	prefix: string,
 ) {
-	// Validate data
-	const validatedSkills = skills.filter(
-		(skill) => skill.name.trim().length > 0,
-	);
-	const validatedAscendancies = ascendancies.filter(
-		(asc) => asc.name.trim().length > 0,
-	);
+	// Save both types together (for backward compatibility)
+	await saveSkillsData(skills, prefix);
+	await saveAscendanciesData(ascendancies, prefix);
+}
 
-	// Save to JSON files
-	await saveDataToFile(validatedSkills, "poe2_skills.json");
-	await saveDataToFile(validatedAscendancies, "poe2_ascendancies.json");
+export async function saveSkillsData(skills: DataObject[], prefix: string) {
+	try {
+		const skillsPath = path.join(config.output.json, `${prefix}_skills.json`);
+		fs.writeFileSync(skillsPath, JSON.stringify(skills, null, 2));
+		console.log(`Saved ${skills.length} skills to ${skillsPath}`);
+	} catch (e) {
+		console.error(`Failed to save skills: ${e}`);
+	}
+}
 
-	console.log(
-		`Successfully saved ${validatedSkills.length} skills and ${validatedAscendancies.length} ascendancies`,
-	);
+export async function saveAscendanciesData(
+	ascendancies: DataObject[],
+	prefix: string,
+) {
+	try {
+		const ascendanciesPath = path.join(
+			config.output.json,
+			`${prefix}_ascendancies.json`,
+		);
+		fs.writeFileSync(ascendanciesPath, JSON.stringify(ascendancies, null, 2));
+		console.log(
+			`Saved ${ascendancies.length} ascendancies to ${ascendanciesPath}`,
+		);
+	} catch (e) {
+		console.error(`Failed to save ascendancies: ${e}`);
+	}
 }

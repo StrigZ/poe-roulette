@@ -8,7 +8,6 @@ export async function downloadImagesWithRateLimit(dataObjects: DataObject[]) {
 
 	for (const dataObject of dataObjects) {
 		if (dataObject.imageUrl) {
-			const filename = generateImageName(dataObject.name);
 			const result = await downloadImage(dataObject.imageUrl, dataObject.name);
 
 			if (result) {
@@ -35,7 +34,7 @@ export async function downloadImagesWithRateLimit(dataObjects: DataObject[]) {
 	return downloadedObjects;
 }
 
-export async function downloadImage(imageUrl: string, filename: string) {
+export async function downloadImage(imageUrl: string, skillName: string) {
 	try {
 		// Add user agent to avoid blocking
 		const response = await axios.get(imageUrl, {
@@ -50,6 +49,32 @@ export async function downloadImage(imageUrl: string, filename: string) {
 			timeout: 10000, // 10 second timeout
 		});
 
+		// Detect image extension from URL or content
+		let extension = ".png"; // default
+		const urlLower = imageUrl.toLowerCase();
+
+		if (urlLower.includes(".jpg") || urlLower.includes(".jpeg")) {
+			extension = ".jpg";
+		} else if (urlLower.includes(".gif")) {
+			extension = ".gif";
+		} else if (urlLower.includes(".webp")) {
+			extension = ".webp";
+		}
+
+		// Generate filename with proper extension - handle Unicode properly
+		let cleanName = skillName
+			.toLowerCase()
+			.replace(/[^a-z0-9а-яё_]/gi, "_") // Allow Russian characters too
+			.replace(/_+/g, "_")
+			.replace(/^_|_$/g, "");
+
+		// If the name becomes empty after cleaning, use a fallback
+		if (!cleanName || cleanName.length === 0) {
+			cleanName = "skill_" + Math.random().toString(36).substring(2, 10);
+		}
+
+		const filename = `${cleanName}${extension}`;
+
 		// Save image to local directory
 		const imagePath = path.join(imagesDir, filename);
 		fs.writeFileSync(imagePath, response.data);
@@ -60,20 +85,6 @@ export async function downloadImage(imageUrl: string, filename: string) {
 		console.error(`Failed to download image ${imageUrl}: ${e}`);
 		return null;
 	}
-}
-
-export function generateImageName(
-	skillName: string,
-	extension: string = ".png",
-): string {
-	// Clean the name to make it filesystem-safe
-	const cleanName = skillName
-		.toLowerCase()
-		.replace(/[^a-z0-9]/g, "_") // Replace non-alphanumeric with underscores
-		.replace(/_+/g, "_") // Remove multiple consecutive underscores
-		.replace(/^_|_$/g, ""); // Remove leading/trailing underscores
-
-	return `${cleanName}${extension}`;
 }
 
 async function randomDelay() {
