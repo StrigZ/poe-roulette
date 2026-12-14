@@ -6,7 +6,7 @@ export function ItemCard({ name, imageSrc }: Skill) {
     <div className="flex flex-col items-center gap-5">
       {imageSrc ? (
         <img
-          src={imageSrc}
+          src={`./src/assets/images/${imageSrc}`}
           className="aspect-square h-20 object-cover rounded-sm border-white"
           alt={`иконка ${name}`}
         />

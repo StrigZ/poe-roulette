@@ -1,4 +1,4 @@
-import { games, type Game } from "../types";
+import { type Game, games } from "../types";
 import { cn } from "../utils/cn";
 
 const gameToTitleMap: Record<Game, string> = {
@@ -24,6 +24,8 @@ export function GamePicker({
             },
           )}
           onClick={() => setGame(game)}
+          type="button"
+          key={game}
         >
           {gameToTitleMap[game]}
         </button>

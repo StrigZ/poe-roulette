@@ -1,94 +1,137 @@
 [
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFour_Ranger1.webp",
-      "name": "Снайпер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFour_Ranger3.webp",
-      "name": "Следопыт"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFourb_Huntress1.webp",
-      "name": "Амазонка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFourb_Huntress2.webp",
-      "name": "Ходящая среди духов"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFourb_Huntress3.webp",
-      "name": "Ритуалист"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFourb_Monk1.webp",
-      "name": "Мастер боевых искусств"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFourb_Monk2.webp",
-      "name": "Заклинатель стихий"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFourb_Monk3.webp",
-      "name": "Служитель Чаюлы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch1.webp",
-      "name": "Инферналист"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch2.webp",
-      "name": "Маг крови"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch3.webp",
-      "name": "Лич"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch3b.webp",
-      "name": "Лич Бездны"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFourb_Sorceress1.webp",
-      "name": "Ткач бурь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFourb_Sorceress2.webp",
-      "name": "Хрономант"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFourb_Sorceress3.webp",
-      "name": "Ученица Варашты"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior1.webp",
-      "name": "Титан"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior2.webp",
-      "name": "Вестник войны"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior3.webp",
-      "name": "Кузнец Китавы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFourb_Mercenary1.webp",
-      "name": "Тактик"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFourb_Mercenary2.webp",
-      "name": "Охотник на ведьм"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFourb_Mercenary3.webp",
-      "name": "Легионер каменитов"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrIntFourb_Druid1.webp",
-      "name": "Оракул"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrIntFourb_Druid2.webp",
-      "name": "Шаман"
-   }
+  {
+    "name": "Снайпер",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFour_Ranger1.webp",
+    "imageSrc": "снайпер.webp"
+  },
+  {
+    "name": "Следопыт",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFour_Ranger3.webp",
+    "imageSrc": "следопыт.webp"
+  },
+  {
+    "name": "Амазонка",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFourb_Huntress1.webp",
+    "imageSrc": "амазонка.webp"
+  },
+  {
+    "name": "Ходящая среди духов",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFourb_Huntress2.webp",
+    "imageSrc": "ходящая_среди_духов.webp"
+  },
+  {
+    "name": "Ритуалист",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexFourb_Huntress3.webp",
+    "imageSrc": "ритуалист.webp"
+  },
+  {
+    "name": "Убийца",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFour_Shadow1.webp",
+    "imageSrc": "убийца.webp"
+  },
+  {
+    "name": "Лазутчик",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFour_Shadow2.webp",
+    "imageSrc": "лазутчик.webp"
+  },
+  {
+    "name": "Мастер боевых искусств",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFourb_Monk1.webp",
+    "imageSrc": "мастер_боевых_искусств.webp"
+  },
+  {
+    "name": "Заклинатель стихий",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFourb_Monk2.webp",
+    "imageSrc": "заклинатель_стихий.webp"
+  },
+  {
+    "name": "Служитель Чаюлы",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconDexIntFourb_Monk3.webp",
+    "imageSrc": "служитель_чаюлы.webp"
+  },
+  {
+    "name": "Инферналист",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch1.webp",
+    "imageSrc": "инферналист.webp"
+  },
+  {
+    "name": "Маг крови",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch2.webp",
+    "imageSrc": "маг_крови.webp"
+  },
+  {
+    "name": "Лич",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch3.webp",
+    "imageSrc": "лич.webp"
+  },
+  {
+    "name": "Лич Бездны",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFour_Witch3b.webp",
+    "imageSrc": "лич_бездны.webp"
+  },
+  {
+    "name": "Ткач бурь",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFourb_Sorceress1.webp",
+    "imageSrc": "ткач_бурь.webp"
+  },
+  {
+    "name": "Хрономант",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFourb_Sorceress2.webp",
+    "imageSrc": "хрономант.webp"
+  },
+  {
+    "name": "Ученица Варашты",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconIntFourb_Sorceress3.webp",
+    "imageSrc": "ученица_варашты.webp"
+  },
+  {
+    "name": "Титан",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior1.webp",
+    "imageSrc": "титан.webp"
+  },
+  {
+    "name": "Вестник войны",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior2.webp",
+    "imageSrc": "вестник_войны.webp"
+  },
+  {
+    "name": "Кузнец Китавы",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrFourb_Warrior3.webp",
+    "imageSrc": "кузнец_китавы.webp"
+  },
+  {
+    "name": "Мастер оружия",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFour_Duelist1.webp",
+    "imageSrc": "мастер_оружия.webp"
+  },
+  {
+    "name": "Рыцарь",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFour_Duelist2.webp",
+    "imageSrc": "рыцарь.webp"
+  },
+  {
+    "name": "Тактик",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFourb_Mercenary1.webp",
+    "imageSrc": "тактик.webp"
+  },
+  {
+    "name": "Охотник на ведьм",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFourb_Mercenary2.webp",
+    "imageSrc": "охотник_на_ведьм.webp"
+  },
+  {
+    "name": "Легионер каменитов",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrDexFourb_Mercenary3.webp",
+    "imageSrc": "легионер_каменитов.webp"
+  },
+  {
+    "name": "Оракул",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrIntFourb_Druid1.webp",
+    "imageSrc": "оракул.webp"
+  },
+  {
+    "name": "Шаман",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/UIImages/Common/IconStrIntFourb_Druid2.webp",
+    "imageSrc": "шаман.webp"
+  }
 ]
