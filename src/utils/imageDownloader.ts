@@ -94,3 +94,41 @@ async function randomDelay() {
 	);
 	await new Promise((resolve) => setTimeout(resolve, delay));
 }
+
+// Add a new function for parallel downloads with configurable concurrency
+export async function downloadImagesParallel(
+	imageUrls: string[],
+	skillNames: string[],
+	maxConcurrent = 5,
+): Promise<string[]> {
+	if (imageUrls.length !== skillNames.length) {
+		throw new Error("Image URLs and skill names must have the same length");
+	}
+
+	const results: (string | null)[] = new Array(imageUrls.length).fill(null);
+
+	// Process images in batches to avoid overwhelming the server
+	for (let i = 0; i < imageUrls.length; i += maxConcurrent) {
+		const batchUrls = imageUrls.slice(i, i + maxConcurrent);
+		const batchNames = skillNames.slice(i, i + maxConcurrent);
+
+		const batchPromises = batchUrls.map((url, index) =>
+			downloadImage(url, batchNames[index]),
+		);
+
+		// Wait for this batch to complete before starting the next one
+		const batchResults = await Promise.allSettled(batchPromises);
+
+		// Store results in correct positions
+		for (let j = 0; j < batchResults.length; j++) {
+			if (batchResults[j].status === "fulfilled") {
+				results[i + j] = batchResults[j].value;
+			} else {
+				console.error(`Failed to download image: ${batchUrls[j]}`);
+				results[i + j] = null;
+			}
+		}
+	}
+
+	return results as string[];
+}

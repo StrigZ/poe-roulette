@@ -1,6 +1,6 @@
 import { getNewPage, navigateToPage } from "../utils/browser";
 import { config, type DataObject } from "../utils/config";
-import { downloadImagesWithRateLimit } from "../utils/imageDownloader";
+import { downloadImagesParallel } from "../utils/imageDownloader";
 
 export async function scrapeAscendancies(limit: number = Infinity) {
 	const page = await getNewPage();
@@ -47,7 +47,32 @@ export async function scrapeAscendancies(limit: number = Infinity) {
 		}, limit);
 
 		console.log(`Successfully scraped ${ascendanciesData.length} ascendancies`);
-		return await downloadImagesWithRateLimit(ascendanciesData);
+
+		// Download images in parallel
+		if (ascendanciesData.length > 0) {
+			const imageUrls = ascendanciesData.map((asc: DataObject) => asc.imageUrl);
+			const ascendancyNames = ascendanciesData.map(
+				(asc: DataObject) => asc.name,
+			);
+
+			try {
+				const results = await downloadImagesParallel(
+					imageUrls,
+					ascendancyNames,
+				);
+
+				// Update the ascendancies data with image paths
+				return ascendanciesData.map((asc: DataObject, index: number) => ({
+					...asc,
+					imageSrc: results[index] ? `./images/${results[index]}` : null,
+				}));
+			} catch (error) {
+				console.error("Error downloading images:", error);
+				return ascendanciesData; // Return data even if image download fails
+			}
+		}
+
+		return ascendanciesData;
 	} finally {
 		await page.close();
 	}

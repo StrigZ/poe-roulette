@@ -1,6 +1,6 @@
 import { getNewPage, navigateToPage } from "../utils/browser";
 import { config, type DataObject } from "../utils/config";
-import { downloadImagesWithRateLimit } from "../utils/imageDownloader";
+import { downloadImagesParallel } from "../utils/imageDownloader";
 
 export async function scrapeSkills(limit: number = Infinity) {
 	const page = await getNewPage();
@@ -52,7 +52,26 @@ export async function scrapeSkills(limit: number = Infinity) {
 
 		console.log(`Successfully scraped ${skillsData.length} skills`);
 
-		return await downloadImagesWithRateLimit(skillsData);
+		// Download images in parallel
+		if (skillsData.length > 0) {
+			const imageUrls = skillsData.map((skill: DataObject) => skill.imageUrl);
+			const skillNames = skillsData.map((skill: DataObject) => skill.name);
+
+			try {
+				const results = await downloadImagesParallel(imageUrls, skillNames);
+
+				// Update the skills data with image paths
+				return skillsData.map((skill: DataObject, index: number) => ({
+					...skill,
+					imageSrc: results[index] ? `./images/${results[index]}` : null,
+				}));
+			} catch (error) {
+				console.error("Error downloading images:", error);
+				return skillsData; // Return data even if image download fails
+			}
+		}
+
+		return skillsData;
 	} finally {
 		await page.close();
 	}

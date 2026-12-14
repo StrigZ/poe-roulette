@@ -62,15 +62,15 @@ Examples:
 		if (scrapeSkillsFlag) {
 			console.log("Scraping skills...");
 			const skills = await scrapeSkills(limit);
+			console.log(`Scraped ${skills.length} skills`);
 			await saveSkillsData(skills, PREFIX);
-			console.log(`Saved ${skills.length} skills`);
 		}
 
 		if (scrapeAscendanciesFlag) {
 			console.log("Scraping ascendancies...");
 			const ascendancies = await scrapeAscendancies(limit);
+			console.log(`Scraped ${ascendancies.length} ascendancies`);
 			await saveAscendanciesData(ascendancies, PREFIX);
-			console.log(`Saved ${ascendancies.length} ascendancies`);
 		}
 
 		console.log("Completed successfully!");
