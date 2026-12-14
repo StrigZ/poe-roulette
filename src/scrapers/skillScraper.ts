@@ -63,7 +63,7 @@ export async function scrapeSkills(limit: number = Infinity) {
 				// Update the skills data with image paths
 				return skillsData.map((skill: DataObject, index: number) => ({
 					...skill,
-					imageSrc: results[index] ? `./images/${results[index]}` : null,
+					imageSrc: results[index] ?? null,
 				}));
 			} catch (error) {
 				console.error("Error downloading images:", error);

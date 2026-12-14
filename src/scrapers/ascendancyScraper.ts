@@ -64,7 +64,7 @@ export async function scrapeAscendancies(limit: number = Infinity) {
 				// Update the ascendancies data with image paths
 				return ascendanciesData.map((asc: DataObject, index: number) => ({
 					...asc,
-					imageSrc: results[index] ? `./images/${results[index]}` : null,
+					imageSrc: results[index] ?? null,
 				}));
 			} catch (error) {
 				console.error("Error downloading images:", error);
