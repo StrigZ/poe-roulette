@@ -1,1562 +1,1177 @@
 [
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAshSkill.webp",
-      "name": "Вестник пепла"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteBoneshatter.webp",
-      "name": "Дробление костей"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteEarthquake.webp",
-      "name": "Землетрясение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteDoubleSlam.webp",
-      "name": "Крутящий удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteHeavyStrike.webp",
-      "name": "Разрушитель брони"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteInfernalCry.webp",
-      "name": "Клич преисподней"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldCharge.webp",
-      "name": "Удар щитом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShockwaveTotem.webp",
-      "name": "Сотрясающий тотем"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAshSkill.webp",
-      "name": "Вестник пепла"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WardingSteel.webp",
-      "name": "Железный барьер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteMagmaBarrier.webp",
-      "name": "Магматический барьер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteScavengedPlating.webp",
-      "name": "Переработанная броня"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteMoltenBlast.webp",
-      "name": "Магмовый взрыв"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BrutePerfectStrike.webp",
-      "name": "Совершенный удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteResonatingShield.webp",
-      "name": "Резонирующий щит"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteEarthshatter.webp",
-      "name": "Разлом земли"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteLeapSlam.webp",
-      "name": "Наскок"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldWall.webp",
-      "name": "Стена щитов"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteVolcanicFissure.webp",
-      "name": "Вулканический разлом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OverwhelmingPressureSkill.webp",
-      "name": "Подавляющее присутствие"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TimeOfNeedSkill.webp",
-      "name": "Час нужды"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarriorForgeHammer.webp",
-      "name": "Молот кузни"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarriorShieldingCry.webp",
-      "name": "Укрепляющий клич"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSunder.webp",
-      "name": "Раскол"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSeismicCry.webp",
-      "name": "Сейсмический клич"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteStampede.webp",
-      "name": "Натиск"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteSuperchargedSlam.webp",
-      "name": "Сверхмощный удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarriorAncestralCry.webp",
-      "name": "Клич предков"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteAncestralWarriorTotem.webp",
-      "name": "Тотем-воин предков"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteHammerOfTheGods.webp",
-      "name": "Молот богов"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BeserkSkill.webp",
-      "name": "Берсерк"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CeaselessRageSkill.webp",
-      "name": "Вечная ярость"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressSummonCompanion.webp",
-      "name": "Компаньон: {0}"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfThunderSkill.webp",
-      "name": "Вестник грома"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ImpaleSkillIcon.webp",
-      "name": "Отступление"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerFrostEscapeShot.webp",
-      "name": "Выстрел с отскоком"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressRemoteMineSpear.webp",
-      "name": "Взрывное копьё"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerLightningArrow.webp",
-      "name": "Стрела молнии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerLightningRodRainSkill.webp",
-      "name": "Громоотвод"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonBurstArrow.webp",
-      "name": "Ядовитая взрывная стрела"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwisterSkillIcon.webp",
-      "name": "Смерч"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressWhirlingSlash.webp",
-      "name": "Вихревой удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FrenziedLungeSkillIcon.webp",
-      "name": "Добивание слабых"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FangsofFrostSkillIcon.webp",
-      "name": "Ледяные клыки"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerFreezingSalvoSkill.webp",
-      "name": "Замораживающий залп"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressStormSpear.webp",
-      "name": "Копьё молнии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBloodHunt.webp",
-      "name": "Выпад"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerSnipeShotArrow.webp",
-      "name": "Прицельный выстрел"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShockingArrow.webp",
-      "name": "Стрела призыва бури"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonVineArrowSkill.webp",
-      "name": "Стрела лиан"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfThunderSkill.webp",
-      "name": "Вестник грома"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPlagueBearerSkill.webp",
-      "name": "Носитель чумы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerWindDancerSkill.webp",
-      "name": "Танцующий с ветром"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBarrageSkill.webp",
-      "name": "Очередь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerElectrocutingRodSkill.webp",
-      "name": "Стрела-проводник"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShearingBolts.webp",
-      "name": "Льдистые стрелы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressRapidAssault.webp",
-      "name": "Стремительное нападение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressSpearField.webp",
-      "name": "Поле копий"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressOverchargedSpear.webp",
-      "name": "Штормовое копьё"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerPoisonBloomSkill.webp",
-      "name": "Ядовитое цветение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBloodHuntSkillIcon.webp",
-      "name": "Кровавая охота"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerGasCloudSkill.webp",
-      "name": "Газовая стрела"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressGlacialLance.webp",
-      "name": "Леденящее копьё"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/projectileweakness.webp",
-      "name": "Метка снайпера"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressTameBeast.webp",
-      "name": "Приручение зверя"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShockingMarkSkill.webp",
-      "name": "Громовая метка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerCombatFrenzySkill.webp",
-      "name": "Боевое бешенство"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfAgonySkill.webp",
-      "name": "Вестник чумы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LingeringMirageSkill.webp",
-      "name": "Призрачный лучник"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CaltropsOnDodgeSkillIcon.webp",
-      "name": "Тропа из кальтропов"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MarkoftheBloodhoundSkillIcon.webp",
-      "name": "Метка кровавой гончей"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerDetonatingArrowSkill.webp",
-      "name": "Взрывная стрела"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerIceShot.webp",
-      "name": "Ледяной выстрел"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PrimalStrikesSkillIcon.webp",
-      "name": "Первобытные удары"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerRainOfArrowsSkill.webp",
-      "name": "Ливень стрел"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderousLeapSkillIcon.webp",
-      "name": "Грозовой скачок"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressExtraElements.webp",
-      "name": "Стихийный раскол"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerShockchainSkill.webp",
-      "name": "Стрела цепной молнии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerTornadoShotSkill.webp",
-      "name": "Вихрь стрел"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WindstormLanceSkillIcon.webp",
-      "name": "Вихревое копьё"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerMagneticSalvo.webp",
-      "name": "Магнетический залп"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SolarisSpearSkillIcon.webp",
-      "name": "Копьё Солярис"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerSpiralVolleySkill.webp",
-      "name": "Спиральный залп"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerToxicDomain.webp",
-      "name": "Отравляющее поле"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WindSerpentsFurySkillIcon.webp",
-      "name": "Ярость воздушного змея"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AlchemistsBoonSkill.webp",
-      "name": "Дар алхимика"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RhoaMountSkillIcon.webp",
-      "name": "Ездовой роа"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BoneBlastWeaponSkill.webp",
-      "name": "Костяной взрыв"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnFreezeSkill.webp",
-      "name": "Сотворение чар при заморозке"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnIgniteSkill.webp",
-      "name": "Сотворение чар при поджоге"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnShockSkill.webp",
-      "name": "Сотворение чар при шоке"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChaosBoltWeaponSkill.webp",
-      "name": "Снаряд хаоса"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CoilOfUndoingSkill.webp",
-      "name": "Петляющие снаряды"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Conductivity.webp",
-      "name": "Проводимость"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DecomposeSkill.webp",
-      "name": "Разложение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AbsolutionBlast.webp",
-      "name": "[DNT] Crushing Earth"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeathPactSkill.webp",
-      "name": "Тёмный договор"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DisciplineWeaponSkill.webp",
-      "name": "Дисциплина"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/EnervatingNovaWeaponSkill.webp",
-      "name": "Изнуряющее кольцо"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BloodTendrilsSkill.webp",
-      "name": "Обескровливание"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WeaponFeastofFlesh.webp",
-      "name": "Пир плоти"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FireballSkillStaff.webp",
-      "name": "Огненный снаряд"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Flammability.webp",
-      "name": "Горючесть"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FreezingShardsStaff.webp",
-      "name": "Морозные осколки"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WrathAuraWeaponSkill.webp",
-      "name": "Громы и молнии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GalvanicFieldWeaponSkill.webp",
-      "name": "Электризующее поле"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChillingAuraSkillStaff.webp",
-      "name": "Ледяное сердце"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Frostbite.webp",
-      "name": "Обморожение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofChaosWeaponSkill.webp",
-      "name": "Спасение от хаоса"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningBoltSkillStaff.webp",
-      "name": "Удар грома"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MaliceWeaponSkill.webp",
-      "name": "Злость"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ManaDrainWeaponSkill.webp",
-      "name": "Вытягивание маны"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtzirisRule.webp",
-      "name": "Преломляющее зеркало"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerSiphonWeaponSkill.webp",
-      "name": "Перелив энергии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofFireWeaponSkill.webp",
-      "name": "Спасение от огня"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofColdWeaponSkill.webp",
-      "name": "Спасение от холода"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PurityofLightningWeaponSkill.webp",
-      "name": "Спасение от молний"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ReapWeaponSkill.webp",
-      "name": "Кровавая жатва"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SigilofPowerWeaponSkill.webp",
-      "name": "Печать силы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchArcherSkeleton.webp",
-      "name": "Скелет-снайпер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWarriorSkeleton.webp",
-      "name": "Приспешник скелет-воин"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSolarOrb.webp",
-      "name": "Сфера солнца"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Soulrend.webp",
-      "name": "Разрыв души"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpellslingerWeaponSkill.webp",
-      "name": "Чароплёт"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RoostOfTheRavenKingSwarm.webp",
-      "name": "Вьющийся заговор"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningBoltSkillStaff.webp",
-      "name": "Удар грома"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlazingCluster.webp",
-      "name": "Янтарный шквал"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSpark.webp",
-      "name": "Искра"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistUnleash.webp",
-      "name": "Высвобождение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VolatileDeadWeaponSkill.webp",
-      "name": "Нестабильный труп"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Wither.webp",
-      "name": "Увядание"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchContagion.webp",
-      "name": "Инфекция"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFlameWall.webp",
-      "name": "Стена пламени"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostBomb.webp",
-      "name": "Морозная бомба"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressIceNova.webp",
-      "name": "Кольцо льда"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchArcherSkeleton.webp",
-      "name": "Скелет-снайпер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSpark.webp",
-      "name": "Искра"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchUnearth.webp",
-      "name": "Эксгумация"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneCage.webp",
-      "name": "Костяная клетка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/enfeeble.webp",
-      "name": "Слабость"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchEssenceDrain.webp",
-      "name": "Похищение сущности"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressGreaterFireball.webp",
-      "name": "Огненный шар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FrostDartsSkillIcon.webp",
-      "name": "Морозные иглы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LivingBombWeaponSkill.webp",
-      "name": "Живая бомба"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressOrbOfStorms.webp",
-      "name": "Сфера бурь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchArsonistSkeleton.webp",
-      "name": "Скелет-поджигатель"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressArcticArmour.webp",
-      "name": "Северная броня"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ConvalescenceSkillIcon.webp",
-      "name": "Оздоровление"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchGrimFeast.webp",
-      "name": "Мрачный пир"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressEnergyRemnants.webp",
-      "name": "Сгустки маны"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchReservationRaginSpirits.webp",
-      "name": "Неистовые духи"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchRavenousSwarm.webp",
-      "name": "Прожорливый рой"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWitheringPresence.webp",
-      "name": "Истощающее присутствие"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressArc.webp",
-      "name": "Цепь молний"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneStorm.webp",
-      "name": "Буря костей"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlazingCluster.webp",
-      "name": "Янтарный шквал"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostbolt.webp",
-      "name": "Морозный шар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchPainOffering.webp",
-      "name": "Подношение боли"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchRaiseZombie.webp",
-      "name": "Поднятие зомби"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchFrostSkeleton.webp",
-      "name": "Скелет-маг льда"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressColdSnap.webp",
-      "name": "Подрыв"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBindSpectre.webp",
-      "name": "Поимка призрака"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchDetonateDead.webp",
-      "name": "Подрыв трупа"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/elementalweakness.webp",
-      "name": "Уязвимость к стихиям"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressManaTempest.webp",
-      "name": "Буря маны"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchProfaneRitual.webp",
-      "name": "Нечестивый ритуал"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/temporalchains.webp",
-      "name": "Путы времени"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/vulnerability.webp",
-      "name": "Беззащитность"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBlasphemy.webp",
-      "name": "Богохульство"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlinkReservation.webp",
-      "name": "Скачок"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnMinionDeath.webp",
-      "name": "Сотворение чар при смерти приспешников"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiphonElements.webp",
-      "name": "Вытягивание стихий"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchDarkEffigy.webp",
-      "name": "Тёмное чучело"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Despair.webp",
-      "name": "Отчаяние"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFrostWall.webp",
-      "name": "Стена льда"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressIncinerate.webp",
-      "name": "Испепеление"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressLightningWarp.webp",
-      "name": "Грозовой переход"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchReaverSkeleton.webp",
-      "name": "Скелет-разоритель"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBallLightning.webp",
-      "name": "Шаровая молния"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBoneOffering.webp",
-      "name": "Подношение костей"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressComet.webp",
-      "name": "Комета"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchFirestorm.webp",
-      "name": "Огненный шторм"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchHexBlast.webp",
-      "name": "Взрыв порчи"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchStormSkeleton.webp",
-      "name": "Скелет-маг молний"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressEyeofWinter.webp",
-      "name": "Око зимы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressFlameblast.webp",
-      "name": "Пламенный взрыв"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressLightningConduit.webp",
-      "name": "Проводник молнии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchBruteSkeleton.webp",
-      "name": "Скелет-громила"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchClericSkeleton.webp",
-      "name": "Скелет-клерик"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchPowerOffering.webp",
-      "name": "Подношение души"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ArchmageSkill.webp",
-      "name": "Архимаг"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCritSkill.webp",
-      "name": "Сотворение чар при критическом попадании"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastonFreezeShockIgnite.webp",
-      "name": "Сотворение чар при стихийном состоянии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalConfluxSkill.webp",
-      "name": "Слияние стихий"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HarvesterSkill.webp",
-      "name": "Принесение в жертву"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteWarbringerDefenders.webp",
-      "name": "Духи предков"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionAnimusExhange.webp",
-      "name": "Обмен анимой"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFalseLife.webp",
-      "name": "Осколки анимы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidShamanUnleashtheElementsSkill.webp",
-      "name": "Апокалипсис"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp",
-      "name": "Архонт Чаюлы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidOracleSpellfluxSkill.webp",
-      "name": "Совпадение судеб"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionBleedSkill.webp",
-      "name": "Кровопускающая смесь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Ловушка Ружана"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Ярость Ружана"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Расплата Ружана"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Обман Келари"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Суд Келари"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Колодец Навиры"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Раскол Навиры"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Rolldodge.webp",
-      "name": "Оазис Навиры"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSandDjinnCorpseBeetles.webp",
-      "name": "Злословие Келари"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkInvokerWildStrike.webp",
-      "name": "Выход стихии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressElementalStorm.webp",
-      "name": "Стихийная буря"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteWarbringerEncasedJade.webp",
-      "name": "Заключение в нефрите"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionFireSkill.webp",
-      "name": "Взрывная смесь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionLightningSkill.webp",
-      "name": "Гремучая смесь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GemBarrier.webp",
-      "name": "Барьер добродетели"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BloodChannel.webp",
-      "name": "Сгустки жизни"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkInvokerMeditate.webp",
-      "name": "Медитация"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/passives/DruidOracleRipFromTimeSkill.webp",
-      "name": "Момент уязвимости"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionPoisonSkill.webp",
-      "name": "Кислотная смесь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerBrewConcoctionColdSkill.webp",
-      "name": "Раскалывающая смесь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSummonFireDjinn.webp",
-      "name": "Ружан, Пылающий меч"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchSummonInfernalFamiliar.webp",
-      "name": "Призыв адской гончей"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSummonSandDjinn.webp",
-      "name": "Келари, Порочные пески"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressSummonWaterDjinn.webp",
-      "name": "Навира, Последний мираж"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmazonElementalInfusionSkillIcon.webp",
-      "name": "Всплеск стихии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkInvokerUnboundAvatar.webp",
-      "name": "Воплощение безудержности"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistUnleash.webp",
-      "name": "Высвобождение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearMaul.webp",
-      "name": "Трёпка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionBitterDead.webp",
-      "name": "Стылые трупы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBlinkReservation.webp",
-      "name": "Скачок"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PrimalistBloodBoilsSkillIcon.webp",
-      "name": "Кипящая кровь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SmithOfKitavaTriggerFireballsSkillIcon.webp",
-      "name": "Чары огня при ударе"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnMeleeBlockSkill.webp",
-      "name": "Сотворение чар при блоке"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordHazard.webp",
-      "name": "Проводящие руны"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DecomposeSkill.webp",
-      "name": "Разложение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchTransformDemon.webp",
-      "name": "Форма демона"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionDetonateLiving.webp",
-      "name": "Взрывная агония"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardforgedMinions.webp",
-      "name": "Вечный марш"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionExplosiveTransmutation.webp",
-      "name": "Взрывное преображение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFrostfireNova.webp",
-      "name": "Кольцо морозного пламени"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionGrimPillars.webp",
-      "name": "Мрачные столпы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistSpectralBellSkill.webp",
-      "name": "Полая концентрация"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistMantraofIllusionsSkill.webp",
-      "name": "Полая форма"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistCarrySpectralBellSkill.webp",
-      "name": "Полый резонанс"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionHollowShell.webp",
-      "name": "Пустая оболочка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TemporalistSynchronisationofPainSkill.webp",
-      "name": "Неизбежная агония"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkBreachWalk.webp",
-      "name": "Проход в Разлом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionLeylines.webp",
-      "name": "Силовые линии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SmithOfKitavaCreateWeaponSkillIcon.webp",
-      "name": "Призыв оружия"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DeadeyeMarkMetagemSkill.webp",
-      "name": "Точные попадания"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerDeadeyeMirageSkill.webp",
-      "name": "Призрачный снайпер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressBucklerParry.webp",
-      "name": "Парирование"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandAxeDefaultSkill.webp",
-      "name": "Удар топором"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandMaceDefaultSkill.webp",
-      "name": "Удар булавой"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandSwordDefaultSkill.webp",
-      "name": "Удар мечом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwoHandAxeDefaultSkill.webp",
-      "name": "Удар топором"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwoHandMaceDefaultSkill.webp",
-      "name": "Удар булавой"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwoHandSwordDefaultSkill.webp",
-      "name": "Удар мечом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DualWieldAxeDefaultSkill.webp",
-      "name": "Удар топором"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BowDefaultSkill.webp",
-      "name": "Выстрел из лука"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandClawDefaultSkill.webp",
-      "name": "Удар когтями"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DualWieldClawDefaultSkill.webp",
-      "name": "Удар когтями"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShot.webp",
-      "name": "Выстрел из самострела"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OneHandDaggerDefaultSkill.webp",
-      "name": "Удар кинжалом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwoHandDaggerDefaultSkill.webp",
-      "name": "Удар кинжалом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FlailDefaultSkill.webp",
-      "name": "Удар кистенем"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DualWieldMaceDefaultSkill.webp",
-      "name": "Удар булавой"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/QuarterstaffDefaultSkill.webp",
-      "name": "Удар посохом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwoHandSpearDefaultSkill.webp",
-      "name": "Удар копьём"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpearDefaultSkill.webp",
-      "name": "Удар копьём"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressIceSpear.webp",
-      "name": "Бросок копья"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DualWieldSwordDefaultSkill.webp",
-      "name": "Удар мечом"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/UnarmedDefaultSkill.webp",
-      "name": "Удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumInfusion.webp",
-      "name": "Питание веризием"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerOwlFeathersSkill.webp",
-      "name": "Первобытный дар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRainofBlades.webp",
-      "name": "Дождь клинков"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunicFortress.webp",
-      "name": "Отвержение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp",
-      "name": "Реликты Калгуура"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionMarkofRepulsion.webp",
-      "name": "Отталкивание"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PrimalistStabCorpseSkillIcon.webp",
-      "name": "Ритуальное жертвоприношение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionKalguuranWard.webp",
-      "name": "Рунное отведение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BruteShieldBlock.webp",
-      "name": "Поднять щит"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumComet.webp",
-      "name": "Падение небес"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchunterSpellAegis.webp",
-      "name": "Чародейский барьер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/consecrated.webp",
-      "name": "Освящение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TacticianDeathFromAboveSkillIcon.webp",
-      "name": "Огневая поддержка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SmithOfKitavaImbueWeaponSkillIcon.webp",
-      "name": "Закалка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistTemporalRift.webp",
-      "name": "Временной разрыв"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistTimeStop.webp",
-      "name": "Остановка времени"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressTemporalistReloadCooldown.webp",
-      "name": "Момент времени"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionTriskelionCascade.webp",
-      "name": "Каскад Трискелиона"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfIceSkill.webp",
-      "name": "Вестник льда"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchWitheringPresence.webp",
-      "name": "Истощающее присутствие"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordManifest.webp",
-      "name": "Веризиевые проявления"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerVividStagsSkill.webp",
-      "name": "Буйное стадо"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkVoidIllusion.webp",
-      "name": "Иллюзия пустоты"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionCracklingBarrier.webp",
-      "name": "Электрический барьер"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardboundMinions.webp",
-      "name": "Барьерные приспешники"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerBearSkill.webp",
-      "name": "Дикий защитник"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFrozenClaws.webp",
-      "name": "Раздирание"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWyvernSwipe.webp",
-      "name": "Рваная рана"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotPhysical.webp",
-      "name": "Бронебойные снаряды"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidEntangle.webp",
-      "name": "Оплетение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExplosiveGrenade.webp",
-      "name": "Взрывная граната"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkLightningStrike.webp",
-      "name": "Раскаты грома"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotPhysical.webp",
-      "name": "Осколочные снаряды"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkIceAmbush.webp",
-      "name": "Направленная заморозка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearSlam.webp",
-      "name": "Яростный удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGlacialCascade.webp",
-      "name": "Ледяной каскад"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkKillingPalm.webp",
-      "name": "Смертельная длань"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidLunarAssault.webp",
-      "name": "Лунное нападение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotPermafrost.webp",
-      "name": "Болты вечной мерзлоты"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidVolcano.webp",
-      "name": "Вулкан"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FlashbangGrenade.webp",
-      "name": "Ослепляющая граната"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotPhysical.webp",
-      "name": "Высокоскоростные снаряды"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotIncendiary.webp",
-      "name": "Поджигающий выстрел"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidRollingMagma.webp",
-      "name": "Ползучая магма"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkWindPalm.webp",
-      "name": "Оглушающая длань"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkTempestBell.webp",
-      "name": "Колокол бури"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGaleStrikeSwing.webp",
-      "name": "Порыв ветра"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWingBlast.webp",
-      "name": "Взмах крыльев"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWolfLeapAttack.webp",
-      "name": "Бросок"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AttritionSkill.webp",
-      "name": "Измор"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBriarpatch.webp",
-      "name": "Колючие кусты"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGhostDance.webp",
-      "name": "Призрачный танец"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfBloodSkill.webp",
-      "name": "Вестник крови"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HeraldOfIceSkill.webp",
-      "name": "Вестник льда"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWildBeast.webp",
-      "name": "Дикая ярость"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WarBannerSkill.webp",
-      "name": "Знамя войны"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFuryoftheMountain.webp",
-      "name": "Ярость горы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotStormblast.webp",
-      "name": "Электризующие осколки"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotPermafrost.webp",
-      "name": "Ледяные осколки"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkComboAttack.webp",
-      "name": "Ледяной удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotIncendiary.webp",
-      "name": "Быстрый выстрел"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkTempestFlurry.webp",
-      "name": "Шквал бури"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/LightningStormSkill.webp",
-      "name": "Гроза"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ToxicGrenade.webp",
-      "name": "Газовая граната"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkVaultingImpact.webp",
-      "name": "Удар в прыжке"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidTundraHunter.webp",
-      "name": "Арктический вой"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidDevourShock.webp",
-      "name": "Пожирание"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercRipwireBallista.webp",
-      "name": "Артиллерийская баллиста"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotIncendiary.webp",
-      "name": "Взрывной выстрел"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearWarcry.webp",
-      "name": "Свирепый рёв"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FreezingMarkSkill.webp",
-      "name": "Морозная метка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotPermafrost.webp",
-      "name": "Леденящий болт"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidSpellTotem.webp",
-      "name": "Колдующий тотем"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShockGrenade.webp",
-      "name": "Электрическая граната"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkSiphoningStrike.webp",
-      "name": "Вытягивающий удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkStormWave.webp",
-      "name": "Штормовая волна"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkFreezingBackflip.webp",
-      "name": "Волна мороза"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidCrossSlash.webp",
-      "name": "Крестовой удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBarkSkin.webp",
-      "name": "Дубовая кожа"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressBarrierInvocation.webp",
-      "name": "Вызов барьера"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DefianceBannerSkill.webp",
-      "name": "Знамя непокорности"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalInvocationSkill.webp",
-      "name": "Вызов стихии"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkLingeringIllusion.webp",
-      "name": "Временная иллюзия"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercShardDespoiler.webp",
-      "name": "Собиратель осколков"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidSummonWolf.webp",
-      "name": "Волчья стая"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkChargedStaff.webp",
-      "name": "Заряженный посох"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkHandOfChayula.webp",
-      "name": "Длань Чаюлы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkMantraofDestruction.webp",
-      "name": "Мантра разрушения"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidElectricSpittle.webp",
-      "name": "Масляная очередь"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/OilGrenade.webp",
-      "name": "Масляная граната"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercArtilleryBallista.webp",
-      "name": "Осадная баллиста"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadeStormblast.webp",
-      "name": "Штормовой болт"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidAwakenedForest.webp",
-      "name": "Молотящие лианы"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearRampage.webp",
-      "name": "Буйство"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercEmergencyReload.webp",
-      "name": "Экстренная перезарядка"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadePermafrost.webp",
-      "name": "Град снарядов"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GrenadeBallistaSkillIcon.webp",
-      "name": "Мортира"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkShatteringPalm.webp",
-      "name": "Раскалывающая длань"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RapidShotStormblast.webp",
-      "name": "Электровспышечные снаряды"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidTornado.webp",
-      "name": "Торнадо"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkWhirlingAssault.webp",
-      "name": "Вихревой налёт"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MercClusterGrenade.webp",
-      "name": "Кластерная граната"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkFlickerStrikeTeleport.webp",
-      "name": "Внезапный удар"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MonkGatheringStorm.webp",
-      "name": "Грядущая буря"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/PowerShotStormblast.webp",
-      "name": "Плазменный заряд"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SiegeCascadePhysical.webp",
-      "name": "Осадный залп"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWalkingCalamity.webp",
-      "name": "Ходячее бедствие"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidLunarBlessing.webp",
-      "name": "Лунное благословение"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFlameBreath.webp",
-      "name": "Пламенное дыхание"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnDodgeRollSkill.webp",
-      "name": "Сотворение чар при кувырке"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChargeMasteryDeath.webp",
-      "name": "Управление зарядами"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DreadBannerSkill.webp",
-      "name": "Знамя страха"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFeralInvocation.webp",
-      "name": "Вызов дикости"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MeleeInvocationSkill.webp",
-      "name": "Вызов жнеца"
-   },
-   {
-      "imageSrc": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuntressTrinitySkillIcon.webp",
-      "name": "Триединство"
-   }
+  {
+    "name": "Эксгумация",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchunearth.webp",
+    "imageSrc": "эксгумация.webp"
+  },
+  {
+    "name": "Инфекция",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchcontagion.webp",
+    "imageSrc": "инфекция.webp"
+  },
+  {
+    "name": "Скелет-снайпер",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witcharcherskeleton.webp",
+    "imageSrc": "скелет_снайпер.webp"
+  },
+  {
+    "name": "Слабость",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/enfeeble.webp",
+    "imageSrc": "слабость.webp"
+  },
+  {
+    "name": "Похищение сущности",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchessencedrain.webp",
+    "imageSrc": "похищение_сущности.webp"
+  },
+  {
+    "name": "Костяная клетка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchbonecage.webp",
+    "imageSrc": "костяная_клетка.webp"
+  },
+  {
+    "name": "Скелет-поджигатель",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witcharsonistskeleton.webp",
+    "imageSrc": "скелет_поджигатель.webp"
+  },
+  {
+    "name": "Поднятие зомби",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchraisezombie.webp",
+    "imageSrc": "поднятие_зомби.webp"
+  },
+  {
+    "name": "Буря костей",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchbonestorm.webp",
+    "imageSrc": "буря_костей.webp"
+  },
+  {
+    "name": "Скелет-маг льда",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchfrostskeleton.webp",
+    "imageSrc": "скелет_маг_льда.webp"
+  },
+  {
+    "name": "Подношение боли",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchpainoffering.webp",
+    "imageSrc": "подношение_боли.webp"
+  },
+  {
+    "name": "Подрыв трупа",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchdetonatedead.webp",
+    "imageSrc": "подрыв_трупа.webp"
+  },
+  {
+    "name": "Нечестивый ритуал",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchprofaneritual.webp",
+    "imageSrc": "нечестивый_ритуал.webp"
+  },
+  {
+    "name": "Поимка призрака",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchbindspectre.webp",
+    "imageSrc": "поимка_призрака.webp"
+  },
+  {
+    "name": "Беззащитность",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/vulnerability.webp",
+    "imageSrc": "беззащитность.webp"
+  },
+  {
+    "name": "Тёмное чучело",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchdarkeffigy.webp",
+    "imageSrc": "тёмное_чучело.webp"
+  },
+  {
+    "name": "Скелет-разоритель",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchreaverskeleton.webp",
+    "imageSrc": "скелет_разоритель.webp"
+  },
+  {
+    "name": "Отчаяние",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/Despair.webp",
+    "imageSrc": "отчаяние.webp"
+  },
+  {
+    "name": "Взрыв порчи",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchhexblast.webp",
+    "imageSrc": "взрыв_порчи.webp"
+  },
+  {
+    "name": "Скелет-маг молний",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchstormskeleton.webp",
+    "imageSrc": "скелет_маг_молний.webp"
+  },
+  {
+    "name": "Подношение костей",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchboneoffering.webp",
+    "imageSrc": "подношение_костей.webp"
+  },
+  {
+    "name": "Извлечение души",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchblight.webp",
+    "imageSrc": "извлечение_души.webp"
+  },
+  {
+    "name": "Скелет-клерик",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchclericskeleton.webp",
+    "imageSrc": "скелет_клерик.webp"
+  },
+  {
+    "name": "Скелет-громила",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchbruteskeleton.webp",
+    "imageSrc": "скелет_громила.webp"
+  },
+  {
+    "name": "Подношение души",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchpoweroffering.webp",
+    "imageSrc": "подношение_души.webp"
+  },
+  {
+    "name": "Стрела молнии",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerlightningarrow.webp",
+    "imageSrc": "стрела_молнии.webp"
+  },
+  {
+    "name": "Выстрел с отскоком",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerfrostescapeshot.webp",
+    "imageSrc": "выстрел_с_отскоком.webp"
+  },
+  {
+    "name": "Ядовитая взрывная стрела",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerpoisonburstarrow.webp",
+    "imageSrc": "ядовитая_взрывная_стрела.webp"
+  },
+  {
+    "name": "Громоотвод",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerlightningrodrainskill.webp",
+    "imageSrc": "громоотвод.webp"
+  },
+  {
+    "name": "Стрела лиан",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerpoisonvinearrowskill.webp",
+    "imageSrc": "стрела_лиан.webp"
+  },
+  {
+    "name": "Замораживающий залп",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerfreezingsalvoskill.webp",
+    "imageSrc": "замораживающий_залп.webp"
+  },
+  {
+    "name": "Прицельный выстрел",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangersnipeshotarrow.webp",
+    "imageSrc": "прицельный_выстрел.webp"
+  },
+  {
+    "name": "Стрела призыва бури",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangershockingarrow.webp",
+    "imageSrc": "стрела_призыва_бури.webp"
+  },
+  {
+    "name": "Ядовитое цветение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerpoisonbloomskill.webp",
+    "imageSrc": "ядовитое_цветение.webp"
+  },
+  {
+    "name": "Ледяной выстрел",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangericeshot.webp",
+    "imageSrc": "ледяной_выстрел.webp"
+  },
+  {
+    "name": "Стрела-проводник",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerelectrocutingrodskill.webp",
+    "imageSrc": "стрела_проводник.webp"
+  },
+  {
+    "name": "Очередь",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerbarrageskill.webp",
+    "imageSrc": "очередь.webp"
+  },
+  {
+    "name": "Газовая стрела",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangergascloudskill.webp",
+    "imageSrc": "газовая_стрела.webp"
+  },
+  {
+    "name": "Громовая метка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shockingmarkskill.webp",
+    "imageSrc": "громовая_метка.webp"
+  },
+  {
+    "name": "Морозная метка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/freezingmarkskill.webp",
+    "imageSrc": "морозная_метка.webp"
+  },
+  {
+    "name": "Метка снайпера",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/projectileweakness.webp",
+    "imageSrc": "метка_снайпера.webp"
+  },
+  {
+    "name": "Льдистые стрелы",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangershearingbolts.webp",
+    "imageSrc": "льдистые_стрелы.webp"
+  },
+  {
+    "name": "Взрывная стрела",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerdetonatingarrowskill.webp",
+    "imageSrc": "взрывная_стрела.webp"
+  },
+  {
+    "name": "Ливень стрел",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerrainofarrowsskill.webp",
+    "imageSrc": "ливень_стрел.webp"
+  },
+  {
+    "name": "Стрела цепной молнии",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangershockchainskill.webp",
+    "imageSrc": "стрела_цепной_молнии.webp"
+  },
+  {
+    "name": "Вихрь стрел",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangertornadoshotskill.webp",
+    "imageSrc": "вихрь_стрел.webp"
+  },
+  {
+    "name": "Магнетический залп",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangermagneticsalvo.webp",
+    "imageSrc": "магнетический_залп.webp"
+  },
+  {
+    "name": "Спиральный залп",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerspiralvolleyskill.webp",
+    "imageSrc": "спиральный_залп.webp"
+  },
+  {
+    "name": "Отравляющее поле",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangertoxicdomain.webp",
+    "imageSrc": "отравляющее_поле.webp"
+  },
+  {
+    "name": "Окровавленный клинок",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistbloodychannelleddash.webp",
+    "imageSrc": "окровавленный_клинок.webp"
+  },
+  {
+    "name": "Песчаное очищение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistsandblade.webp",
+    "imageSrc": "песчаное_очищение.webp"
+  },
+  {
+    "name": "Наступление",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistengage.webp",
+    "imageSrc": "наступление.webp"
+  },
+  {
+    "name": "Заряженный разрез",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistlightningassault.webp",
+    "imageSrc": "заряженный_разрез.webp"
+  },
+  {
+    "name": "Кровоизлияние",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistbloodlossslash.webp",
+    "imageSrc": "кровоизлияние.webp"
+  },
+  {
+    "name": "Разрез земли",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistburiedblades.webp",
+    "imageSrc": "разрез_земли.webp"
+  },
+  {
+    "name": "Устрашение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistinsultingcry.webp",
+    "imageSrc": "устрашение.webp"
+  },
+  {
+    "name": "Прокол земли",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistplungingblade.webp",
+    "imageSrc": "прокол_земли.webp"
+  },
+  {
+    "name": "Разрывающий рывок",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistdash.webp",
+    "imageSrc": "разрывающий_рывок.webp"
+  },
+  {
+    "name": "Перфорация",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistperforate.webp",
+    "imageSrc": "перфорация.webp"
+  },
+  {
+    "name": "Пронзание",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistopenwound.webp",
+    "imageSrc": "пронзание.webp"
+  },
+  {
+    "name": "Вихрь",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistswordcyclone.webp",
+    "imageSrc": "вихрь.webp"
+  },
+  {
+    "name": "Секущие ветра",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistslicingwinds.webp",
+    "imageSrc": "секущие_ветра.webp"
+  },
+  {
+    "name": "Отдающиеся удары",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistechoingstrikes.webp",
+    "imageSrc": "отдающиеся_удары.webp"
+  },
+  {
+    "name": "Отвага гладиатора",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistdualwildreadystanceglory.webp",
+    "imageSrc": "отвага_гладиатора.webp"
+  },
+  {
+    "name": "Проводящий клинок",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistshockedgroundswordcall.webp",
+    "imageSrc": "проводящий_клинок.webp"
+  },
+  {
+    "name": "Метка кровавой гончей",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/markofthebloodhoundskillicon.webp",
+    "imageSrc": "метка_кровавой_гончей.webp"
+  },
+  {
+    "name": "Потрошение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistkillzone.webp",
+    "imageSrc": "потрошение.webp"
+  },
+  {
+    "name": "Разрубатель миров",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistbigswordworldcutterbase.webp",
+    "imageSrc": "разрубатель_миров.webp"
+  },
+  {
+    "name": "Дождь из стали",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistswordstormrain.webp",
+    "imageSrc": "дождь_из_стали.webp"
+  },
+  {
+    "name": "Шок и трепет",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistlightninggloryskill.webp",
+    "imageSrc": "шок_и_трепет.webp"
+  },
+  {
+    "name": "Песчаный взрыв",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistsandvortex.webp",
+    "imageSrc": "песчаный_взрыв.webp"
+  },
+  {
+    "name": "Покров",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowsmokebomb.webp",
+    "imageSrc": "покров.webp"
+  },
+  {
+    "name": "Замораживающая ловушка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowfreezingtrap.webp",
+    "imageSrc": "замораживающая_ловушка.webp"
+  },
+  {
+    "name": "Бесплотные ножи",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowetherealknives.webp",
+    "imageSrc": "бесплотные_ножи.webp"
+  },
+  {
+    "name": "Удар гадюки",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowvirulentstrike.webp",
+    "imageSrc": "удар_гадюки.webp"
+  },
+  {
+    "name": "Сотрясающая ловушка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowconcussivetrap.webp",
+    "imageSrc": "сотрясающая_ловушка.webp"
+  },
+  {
+    "name": "Моровой залп",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowpestilentvolley.webp",
+    "imageSrc": "моровой_залп.webp"
+  },
+  {
+    "name": "Клинок ночи",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowbladeofnight.webp",
+    "imageSrc": "клинок_ночи.webp"
+  },
+  {
+    "name": "Бросок кобры",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowcobralash.webp",
+    "imageSrc": "бросок_кобры.webp"
+  },
+  {
+    "name": "Огненная ловушка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowfiretrap.webp",
+    "imageSrc": "огненная_ловушка.webp"
+  },
+  {
+    "name": "Шёпот проклятых",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp",
+    "imageSrc": "шёпот_проклятых.webp"
+  },
+  {
+    "name": "Нападение из тени",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowassault.webp",
+    "imageSrc": "нападение_из_тени.webp"
+  },
+  {
+    "name": "Извлечение тени",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowextraction.webp",
+    "imageSrc": "извлечение_тени.webp"
+  },
+  {
+    "name": "Шквал клинков",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowwhirlingblades.webp",
+    "imageSrc": "шквал_клинков.webp"
+  },
+  {
+    "name": "Отравляющая ловушка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadownoxioustrap.webp",
+    "imageSrc": "отравляющая_ловушка.webp"
+  },
+  {
+    "name": "Детонация",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowmachinations.webp",
+    "imageSrc": "детонация.webp"
+  },
+  {
+    "name": "Электризующая ловушка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowparalysistrap.webp",
+    "imageSrc": "электризующая_ловушка.webp"
+  },
+  {
+    "name": "Укус гадюки",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowvipersbite.webp",
+    "imageSrc": "укус_гадюки.webp"
+  },
+  {
+    "name": "Доппельгангер",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowduplicity.webp",
+    "imageSrc": "доппельгангер.webp"
+  },
+  {
+    "name": "Ловушка пустоты",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadownulltrap.webp",
+    "imageSrc": "ловушка_пустоты.webp"
+  },
+  {
+    "name": "Запасной план",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowcontingencyplan.webp",
+    "imageSrc": "запасной_план.webp"
+  },
+  {
+    "name": "Вихрь клинков",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowbladevortex.webp",
+    "imageSrc": "вихрь_клинков.webp"
+  },
+  {
+    "name": "Кассетная ловушка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowclustertrap.webp",
+    "imageSrc": "кассетная_ловушка.webp"
+  },
+  {
+    "name": "Затмение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadoweclipse.webp",
+    "imageSrc": "затмение.webp"
+  },
+  {
+    "name": "Кошмар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadownightmare.webp",
+    "imageSrc": "кошмар.webp"
+  },
+  {
+    "name": "Паутинная ловушка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowweavertrap.webp",
+    "imageSrc": "паутинная_ловушка.webp"
+  },
+  {
+    "name": "Расплавленная кузница",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/anviloffaithskill.webp",
+    "imageSrc": "расплавленная_кузница.webp"
+  },
+  {
+    "name": "Крутящий удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutedoubleslam.webp",
+    "imageSrc": "крутящий_удар.webp"
+  },
+  {
+    "name": "Дробление костей",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteboneshatter.webp",
+    "imageSrc": "дробление_костей.webp"
+  },
+  {
+    "name": "Землетрясение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteearthquake.webp",
+    "imageSrc": "землетрясение.webp"
+  },
+  {
+    "name": "Удар щитом",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldcharge.webp",
+    "imageSrc": "удар_щитом.webp"
+  },
+  {
+    "name": "Клич преисподней",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteinfernalcry.webp",
+    "imageSrc": "клич_преисподней.webp"
+  },
+  {
+    "name": "Сотрясающий тотем",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp",
+    "imageSrc": "сотрясающий_тотем.webp"
+  },
+  {
+    "name": "Разрушитель брони",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteheavystrike.webp",
+    "imageSrc": "разрушитель_брони.webp"
+  },
+  {
+    "name": "Совершенный удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteperfectstrike.webp",
+    "imageSrc": "совершенный_удар.webp"
+  },
+  {
+    "name": "Резонирующий щит",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteresonatingshield.webp",
+    "imageSrc": "резонирующий_щит.webp"
+  },
+  {
+    "name": "Магмовый взрыв",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutemoltenblast.webp",
+    "imageSrc": "магмовый_взрыв.webp"
+  },
+  {
+    "name": "Разлом земли",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteearthshatter.webp",
+    "imageSrc": "разлом_земли.webp"
+  },
+  {
+    "name": "Вулканический разлом",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutevolcanicfissure.webp",
+    "imageSrc": "вулканический_разлом.webp"
+  },
+  {
+    "name": "Наскок",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp",
+    "imageSrc": "наскок.webp"
+  },
+  {
+    "name": "Стена щитов",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp",
+    "imageSrc": "стена_щитов.webp"
+  },
+  {
+    "name": "Раскол",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutesunder.webp",
+    "imageSrc": "раскол.webp"
+  },
+  {
+    "name": "Молот кузни",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorforgehammer.webp",
+    "imageSrc": "молот_кузни.webp"
+  },
+  {
+    "name": "Укрепляющий клич",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorshieldingcry.webp",
+    "imageSrc": "укрепляющий_клич.webp"
+  },
+  {
+    "name": "Сверхмощный удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutesuperchargedslam.webp",
+    "imageSrc": "сверхмощный_удар.webp"
+  },
+  {
+    "name": "Натиск",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutestampede.webp",
+    "imageSrc": "натиск.webp"
+  },
+  {
+    "name": "Сейсмический клич",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteseismiccry.webp",
+    "imageSrc": "сейсмический_клич.webp"
+  },
+  {
+    "name": "Молот богов",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutehammerofthegods.webp",
+    "imageSrc": "молот_богов.webp"
+  },
+  {
+    "name": "Тотем-воин предков",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteancestralwarriortotem.webp",
+    "imageSrc": "тотем_воин_предков.webp"
+  },
+  {
+    "name": "Клич предков",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorancestralcry.webp",
+    "imageSrc": "клич_предков.webp"
+  },
+  {
+    "name": "Искра",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressspark.webp",
+    "imageSrc": "искра.webp"
+  },
+  {
+    "name": "Кольцо льда",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressicenova.webp",
+    "imageSrc": "кольцо_льда.webp"
+  },
+  {
+    "name": "Стена пламени",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressflamewall.webp",
+    "imageSrc": "стена_пламени.webp"
+  },
+  {
+    "name": "Морозная бомба",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressfrostbomb.webp",
+    "imageSrc": "морозная_бомба.webp"
+  },
+  {
+    "name": "Морозные иглы",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/frostdartsskillicon.webp",
+    "imageSrc": "морозные_иглы.webp"
+  },
+  {
+    "name": "Живая бомба",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/livingbombweaponskill.webp",
+    "imageSrc": "живая_бомба.webp"
+  },
+  {
+    "name": "Подрыв",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceresscoldsnap.webp",
+    "imageSrc": "подрыв.webp"
+  },
+  {
+    "name": "Огненный шар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressgreaterfireball.webp",
+    "imageSrc": "огненный_шар.webp"
+  },
+  {
+    "name": "Сфера бурь",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressorbofstorms.webp",
+    "imageSrc": "сфера_бурь.webp"
+  },
+  {
+    "name": "Морозный шар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressfrostbolt.webp",
+    "imageSrc": "морозный_шар.webp"
+  },
+  {
+    "name": "Цепь молний",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressarc.webp",
+    "imageSrc": "цепь_молний.webp"
+  },
+  {
+    "name": "Янтарный шквал",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressblazingcluster.webp",
+    "imageSrc": "янтарный_шквал.webp"
+  },
+  {
+    "name": "Уязвимость к стихиям",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/elementalweakness.webp",
+    "imageSrc": "уязвимость_к_стихиям.webp"
+  },
+  {
+    "name": "Буря маны",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressmanatempest.webp",
+    "imageSrc": "буря_маны.webp"
+  },
+  {
+    "name": "Путы времени",
+    "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/4K/temporalchains.webp",
+    "imageSrc": "путы_времени.webp"
+  },
+  {
+    "name": "Испепеление",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressincinerate.webp",
+    "imageSrc": "испепеление.webp"
+  },
+  {
+    "name": "Грозовой переход",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceresslightningwarp.webp",
+    "imageSrc": "грозовой_переход.webp"
+  },
+  {
+    "name": "Стена льда",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressfrostwall.webp",
+    "imageSrc": "стена_льда.webp"
+  },
+  {
+    "name": "Шаровая молния",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressballlightning.webp",
+    "imageSrc": "шаровая_молния.webp"
+  },
+  {
+    "name": "Комета",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceresscomet.webp",
+    "imageSrc": "комета.webp"
+  },
+  {
+    "name": "Огненный шторм",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/witchfirestorm.webp",
+    "imageSrc": "огненный_шторм.webp"
+  },
+  {
+    "name": "Пламенный взрыв",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressflameblast.webp",
+    "imageSrc": "пламенный_взрыв.webp"
+  },
+  {
+    "name": "Око зимы",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceresseyeofwinter.webp",
+    "imageSrc": "око_зимы.webp"
+  },
+  {
+    "name": "Проводник молнии",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceresslightningconduit.webp",
+    "imageSrc": "проводник_молнии.webp"
+  },
+  {
+    "name": "Отступление",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/impaleskillicon.webp",
+    "imageSrc": "отступление.webp"
+  },
+  {
+    "name": "Вихревой удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntresswhirlingslash.webp",
+    "imageSrc": "вихревой_удар.webp"
+  },
+  {
+    "name": "Смерч",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/twisterskillicon.webp",
+    "imageSrc": "смерч.webp"
+  },
+  {
+    "name": "Взрывное копьё",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressremoteminespear.webp",
+    "imageSrc": "взрывное_копьё.webp"
+  },
+  {
+    "name": "Копьё молнии",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressstormspear.webp",
+    "imageSrc": "копьё_молнии.webp"
+  },
+  {
+    "name": "Выпад",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressbloodhunt.webp",
+    "imageSrc": "выпад.webp"
+  },
+  {
+    "name": "Ледяные клыки",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/fangsoffrostskillicon.webp",
+    "imageSrc": "ледяные_клыки.webp"
+  },
+  {
+    "name": "Добивание слабых",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/frenziedlungeskillicon.webp",
+    "imageSrc": "добивание_слабых.webp"
+  },
+  {
+    "name": "Стремительное нападение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressrapidassault.webp",
+    "imageSrc": "стремительное_нападение.webp"
+  },
+  {
+    "name": "Очередь",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rangerbarrageskill.webp",
+    "imageSrc": "очередь.webp"
+  },
+  {
+    "name": "Поле копий",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressspearfield.webp",
+    "imageSrc": "поле_копий.webp"
+  },
+  {
+    "name": "Штормовое копьё",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressoverchargedspear.webp",
+    "imageSrc": "штормовое_копьё.webp"
+  },
+  {
+    "name": "Кровавый угар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistbloodrage.webp",
+    "imageSrc": "кровавый_угар.webp"
+  },
+  {
+    "name": "Приручение зверя",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntresstamebeast.webp",
+    "imageSrc": "приручение_зверя.webp"
+  },
+  {
+    "name": "Леденящее копьё",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressglaciallance.webp",
+    "imageSrc": "леденящее_копьё.webp"
+  },
+  {
+    "name": "Кровавая охота",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressbloodhuntskillicon.webp",
+    "imageSrc": "кровавая_охота.webp"
+  },
+  {
+    "name": "Первобытные удары",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/primalstrikesskillicon.webp",
+    "imageSrc": "первобытные_удары.webp"
+  },
+  {
+    "name": "Метка кровавой гончей",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/markofthebloodhoundskillicon.webp",
+    "imageSrc": "метка_кровавой_гончей.webp"
+  },
+  {
+    "name": "Грозовой скачок",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/thunderousleapskillicon.webp",
+    "imageSrc": "грозовой_скачок.webp"
+  },
+  {
+    "name": "Вихревое копьё",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/windstormlanceskillicon.webp",
+    "imageSrc": "вихревое_копьё.webp"
+  },
+  {
+    "name": "Стихийный раскол",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/huntressextraelements.webp",
+    "imageSrc": "стихийный_раскол.webp"
+  },
+  {
+    "name": "Ярость воздушного змея",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/windserpentsfuryskillicon.webp",
+    "imageSrc": "ярость_воздушного_змея.webp"
+  },
+  {
+    "name": "Копьё Солярис",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/solarisspearskillicon.webp",
+    "imageSrc": "копьё_солярис.webp"
+  },
+  {
+    "name": "Взрывная граната",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/explosivegrenade.webp",
+    "imageSrc": "взрывная_граната.webp"
+  },
+  {
+    "name": "Болты вечной мерзлоты",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/burstshotpermafrost.webp",
+    "imageSrc": "болты_вечной_мерзлоты.webp"
+  },
+  {
+    "name": "Осколочные снаряды",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/burstshotphysical.webp",
+    "imageSrc": "осколочные_снаряды.webp"
+  },
+  {
+    "name": "Бронебойные снаряды",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rapidshotphysical.webp",
+    "imageSrc": "бронебойные_снаряды.webp"
+  },
+  {
+    "name": "Ослепляющая граната",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/flashbanggrenade.webp",
+    "imageSrc": "ослепляющая_граната.webp"
+  },
+  {
+    "name": "Высокоскоростные снаряды",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/powershotphysical.webp",
+    "imageSrc": "высокоскоростные_снаряды.webp"
+  },
+  {
+    "name": "Поджигающий выстрел",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/burstshotincendiary.webp",
+    "imageSrc": "поджигающий_выстрел.webp"
+  },
+  {
+    "name": "Электризующие снаряды",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rapidshotstormblast.webp",
+    "imageSrc": "электризующие_снаряды.webp"
+  },
+  {
+    "name": "Ледяные осколки",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rapidshotpermafrost.webp",
+    "imageSrc": "ледяные_осколки.webp"
+  },
+  {
+    "name": "Газовая граната",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/toxicgrenade.webp",
+    "imageSrc": "газовая_граната.webp"
+  },
+  {
+    "name": "Быстрый выстрел",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/rapidshotincendiary.webp",
+    "imageSrc": "быстрый_выстрел.webp"
+  },
+  {
+    "name": "Артиллерийская баллиста",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/mercripwireballista.webp",
+    "imageSrc": "артиллерийская_баллиста.webp"
+  },
+  {
+    "name": "Леденящий болт",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/powershotpermafrost.webp",
+    "imageSrc": "леденящий_болт.webp"
+  },
+  {
+    "name": "Взрывной выстрел",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/powershotincendiary.webp",
+    "imageSrc": "взрывной_выстрел.webp"
+  },
+  {
+    "name": "Электрическая граната",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shockgrenade.webp",
+    "imageSrc": "электрическая_граната.webp"
+  },
+  {
+    "name": "Масляная граната",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/oilgrenade.webp",
+    "imageSrc": "масляная_граната.webp"
+  },
+  {
+    "name": "Электровспышечные осколки",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/burstshotstormblast.webp",
+    "imageSrc": "электровспышечные_осколки.webp"
+  },
+  {
+    "name": "Осадная баллиста",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/mercartilleryballista.webp",
+    "imageSrc": "осадная_баллиста.webp"
+  },
+  {
+    "name": "Град снарядов",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/siegecascadepermafrost.webp",
+    "imageSrc": "град_снарядов.webp"
+  },
+  {
+    "name": "Штормовой болт",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/siegecascadestormblast.webp",
+    "imageSrc": "штормовой_болт.webp"
+  },
+  {
+    "name": "Экстренная перезарядка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/mercemergencyreload.webp",
+    "imageSrc": "экстренная_перезарядка.webp"
+  },
+  {
+    "name": "Мортира",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/grenadeballistaskillicon.webp",
+    "imageSrc": "мортира.webp"
+  },
+  {
+    "name": "Осадный залп",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/siegecascadephysical.webp",
+    "imageSrc": "осадный_залп.webp"
+  },
+  {
+    "name": "Плазменный заряд",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/powershotstormblast.webp",
+    "imageSrc": "плазменный_заряд.webp"
+  },
+  {
+    "name": "Кластерная граната",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/mercclustergrenade.webp",
+    "imageSrc": "кластерная_граната.webp"
+  },
+  {
+    "name": "Раскаты грома",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monklightningstrike.webp",
+    "imageSrc": "раскаты_грома.webp"
+  },
+  {
+    "name": "Направленная заморозка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkiceambush.webp",
+    "imageSrc": "направленная_заморозка.webp"
+  },
+  {
+    "name": "Смертельная длань",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkkillingpalm.webp",
+    "imageSrc": "смертельная_длань.webp"
+  },
+  {
+    "name": "Ледяной каскад",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkglacialcascade.webp",
+    "imageSrc": "ледяной_каскад.webp"
+  },
+  {
+    "name": "Оглушающая длань",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkwindpalm.webp",
+    "imageSrc": "оглушающая_длань.webp"
+  },
+  {
+    "name": "Колокол бури",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monktempestbell.webp",
+    "imageSrc": "колокол_бури.webp"
+  },
+  {
+    "name": "Порыв ветра",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkgalestrikeswing.webp",
+    "imageSrc": "порыв_ветра.webp"
+  },
+  {
+    "name": "Ледяной удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkcomboattack.webp",
+    "imageSrc": "ледяной_удар.webp"
+  },
+  {
+    "name": "Шквал бури",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monktempestflurry.webp",
+    "imageSrc": "шквал_бури.webp"
+  },
+  {
+    "name": "Удар в прыжке",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkvaultingimpact.webp",
+    "imageSrc": "удар_в_прыжке.webp"
+  },
+  {
+    "name": "Волна мороза",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkfreezingbackflip.webp",
+    "imageSrc": "волна_мороза.webp"
+  },
+  {
+    "name": "Вытягивающий удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monksiphoningstrike.webp",
+    "imageSrc": "вытягивающий_удар.webp"
+  },
+  {
+    "name": "Штормовая волна",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkstormwave.webp",
+    "imageSrc": "штормовая_волна.webp"
+  },
+  {
+    "name": "Морозная метка",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/freezingmarkskill.webp",
+    "imageSrc": "морозная_метка.webp"
+  },
+  {
+    "name": "Заряженный посох",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkchargedstaff.webp",
+    "imageSrc": "заряженный_посох.webp"
+  },
+  {
+    "name": "Мантра разрушения",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkmantraofdestruction.webp",
+    "imageSrc": "мантра_разрушения.webp"
+  },
+  {
+    "name": "Длань Чаюлы",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkhandofchayula.webp",
+    "imageSrc": "длань_чаюлы.webp"
+  },
+  {
+    "name": "Раскалывающая длань",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkshatteringpalm.webp",
+    "imageSrc": "раскалывающая_длань.webp"
+  },
+  {
+    "name": "Вихревой налёт",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkwhirlingassault.webp",
+    "imageSrc": "вихревой_налёт.webp"
+  },
+  {
+    "name": "Внезапный удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkflickerstriketeleport.webp",
+    "imageSrc": "внезапный_удар.webp"
+  },
+  {
+    "name": "Грядущая буря",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/monkgatheringstorm.webp",
+    "imageSrc": "грядущая_буря.webp"
+  },
+  {
+    "name": "Лунное нападение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidlunarassault.webp",
+    "imageSrc": "лунное_нападение.webp"
+  },
+  {
+    "name": "Оплетение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidentangle.webp",
+    "imageSrc": "оплетение.webp"
+  },
+  {
+    "name": "Вулкан",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidvolcano.webp",
+    "imageSrc": "вулкан.webp"
+  },
+  {
+    "name": "Яростный удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidbearslam.webp",
+    "imageSrc": "яростный_удар.webp"
+  },
+  {
+    "name": "Ползучая магма",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidrollingmagma.webp",
+    "imageSrc": "ползучая_магма.webp"
+  },
+  {
+    "name": "Сотрясающий тотем",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp",
+    "imageSrc": "сотрясающий_тотем.webp"
+  },
+  {
+    "name": "Взмах крыльев",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidwingblast.webp",
+    "imageSrc": "взмах_крыльев.webp"
+  },
+  {
+    "name": "Бросок",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidwolfleapattack.webp",
+    "imageSrc": "бросок.webp"
+  },
+  {
+    "name": "Гроза",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/lightningstormskill.webp",
+    "imageSrc": "гроза.webp"
+  },
+  {
+    "name": "Пожирание",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druiddevourshock.webp",
+    "imageSrc": "пожирание.webp"
+  },
+  {
+    "name": "Арктический вой",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidtundrahunter.webp",
+    "imageSrc": "арктический_вой.webp"
+  },
+  {
+    "name": "Ярость горы",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidfuryofthemountain.webp",
+    "imageSrc": "ярость_горы.webp"
+  },
+  {
+    "name": "Свирепый рёв",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidbearwarcry.webp",
+    "imageSrc": "свирепый_рёв.webp"
+  },
+  {
+    "name": "Колдующий тотем",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidspelltotem.webp",
+    "imageSrc": "колдующий_тотем.webp"
+  },
+  {
+    "name": "Крестовой удар",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidcrossslash.webp",
+    "imageSrc": "крестовой_удар.webp"
+  },
+  {
+    "name": "Молотящие лианы",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidawakenedforest.webp",
+    "imageSrc": "молотящие_лианы.webp"
+  },
+  {
+    "name": "Масляная очередь",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidelectricspittle.webp",
+    "imageSrc": "масляная_очередь.webp"
+  },
+  {
+    "name": "Буйство",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidbearrampage.webp",
+    "imageSrc": "буйство.webp"
+  },
+  {
+    "name": "Торнадо",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidtornado.webp",
+    "imageSrc": "торнадо.webp"
+  },
+  {
+    "name": "Пламенное дыхание",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidflamebreath.webp",
+    "imageSrc": "пламенное_дыхание.webp"
+  },
+  {
+    "name": "Лунное благословение",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidlunarblessing.webp",
+    "imageSrc": "лунное_благословение.webp"
+  },
+  {
+    "name": "Ходячее бедствие",
+    "imageUrl": "https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/druidwalkingcalamity.webp",
+    "imageSrc": "ходячее_бедствие.webp"
+  }
 ]
