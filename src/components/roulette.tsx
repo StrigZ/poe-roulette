@@ -1,11 +1,11 @@
+import { useRef, useState } from "react";
 import SlotCounter, {
   type SlotCounterProps,
   type SlotCounterRef,
 } from "react-slot-counter";
-import { useRef, useState } from "react";
-import { ItemCard } from "./item-card";
-import type { Game } from "../types";
 import { useGetRandom } from "../hooks/use-get-random";
+import type { Game } from "../types";
+import { ItemCard } from "./item-card";
 
 const slotSettings: SlotCounterProps = {
   duration: 3,
@@ -57,7 +57,7 @@ export function Roulette({ game }: { game: Game }) {
           ref={skillCounterRef}
           startValueOnce
           autoAnimationStart={false}
-          value={[<ItemCard {...skillResult} />]}
+          value={[<ItemCard {...skillResult} key={skillResult.name} />]}
           dummyCharacters={getDummySkills()}
         />
         <SlotCounter
@@ -65,13 +65,14 @@ export function Roulette({ game }: { game: Game }) {
           ref={ascendancyCounterRef}
           startValueOnce
           autoAnimationStart={false}
-          value={[<ItemCard {...ascendancyResult} />]}
+          value={[<ItemCard {...ascendancyResult} key={ascendancyResult.name} />]}
           dummyCharacters={getDummyAscendancies()}
         />
       </div>
       <button
         onClick={handleClick}
         className="bg-blue-400 uppercase text-white font-bold text-xl rounded-xl p-4 cursor-pointer scale-100 active:scale-105 ring"
+        type="button"
       >
         Крутим барабан
       </button>
