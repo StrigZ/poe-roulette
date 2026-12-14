@@ -1,12 +1,15 @@
 import { ImageOff } from "lucide-react";
 import type { Skill } from "../types";
+import { imageUrl } from "../utils/images";
 
 export function ItemCard({ name, imageSrc }: Skill) {
+    const src = imageSrc ? imageUrl(imageSrc) : "";
+
   return (
     <div className="flex flex-col items-center gap-5">
       {imageSrc ? (
         <img
-          src={`./src/assets/images/${imageSrc}`}
+          src={src}
           className="aspect-square h-20 object-cover rounded-sm border-white"
           alt={`иконка ${name}`}
         />
