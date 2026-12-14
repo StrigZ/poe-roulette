@@ -1,7 +1,7 @@
-import puppeteer, { type Page } from "puppeteer";
+import puppeteer, { type Browser, type Page } from "puppeteer";
 import { config } from "./config";
 
-let browser: puppeteer.Browser | null = null;
+let browser: Browser | null = null;
 
 export async function initializeBrowser() {
 	if (browser) {

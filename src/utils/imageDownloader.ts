@@ -122,6 +122,7 @@ export async function downloadImagesParallel(
 		// Store results in correct positions
 		for (let j = 0; j < batchResults.length; j++) {
 			if (batchResults[j].status === "fulfilled") {
+				// @ts-ignore
 				results[i + j] = batchResults[j].value;
 			} else {
 				console.error(`Failed to download image: ${batchUrls[j]}`);
